@@ -7,12 +7,14 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
 
 /**
- * Ensure that unique methods are always renamed
+ * Ensure that unique members are always renamed
  */
 @MixinTest(box = UniqueTarget.class, fabricMixin = TestOption.ON, minFabricMixin = "0.17.6")
 public class RenamedUniqueTest {
     @Mixin(UniqueTarget.class)
     static class TheMixin {
+        @Unique
+        private Void myField;
         @Unique
         private void myMethod() {
 
