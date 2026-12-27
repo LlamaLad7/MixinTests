@@ -12,7 +12,7 @@ import org.spongepowered.asm.mixin.Unique;
  */
 @MixinTest(box = UniqueTarget.class)
 public class UnchangedUniqueTest {
-    @Config(fabricCompat = FabricUtil.COMPATIBILITY_0_17_5)
+    @Config(fabricCompat = FabricUtil.COMPATIBILITY_0_17_4)
     @Mixin(UniqueTarget.class)
     static class TheMixin {
         @Unique
