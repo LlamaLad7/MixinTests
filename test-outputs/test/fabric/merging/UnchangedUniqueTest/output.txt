@@ -1,0 +1,5 @@
+protected void com.llamalad7.mixintests.tests.targets.UniqueTarget.box()
+private void com.llamalad7.mixintests.tests.targets.UniqueTarget.myMethod()
+private java.lang.Void com.llamalad7.mixintests.tests.targets.UniqueTarget.myField
+myMethod found
+myField found
