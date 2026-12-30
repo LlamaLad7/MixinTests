@@ -1,0 +1,9 @@
+field: default
+static: static
+array: array
+number: 5
+combine: default+7+[[array]]
+staticMethod: staticMethod(arg)
+create: static, created, [[array]], 5
+ClassCastException
+target: newStatic, new, [[newArray]], 6
