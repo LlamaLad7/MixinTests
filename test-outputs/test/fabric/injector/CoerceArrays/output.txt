@@ -1,0 +1,7 @@
+injectObject: arg, [[element]]
+injectSmallerArray: arg, [[element]]
+injectSameSizeArray: arg, [[element]]
+redirect: [[element]], arg, [[element]]
+arg, redirected
+injectPrimitiveArray: [[1, 2]]
+[[1, 2]]
