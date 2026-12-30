@@ -1,0 +1,3 @@
+number: 5
+toString: static, default, [[array]], 5
+target: static, default, [[array]], 5
